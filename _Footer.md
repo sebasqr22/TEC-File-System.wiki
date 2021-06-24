@@ -1,0 +1,1 @@
+[Instituto Tecnológico de Costa Rica - Ing. Computadores](https://www.tec.ac.cr/programas-academicos/licenciatura-ingenieria-computadores)
