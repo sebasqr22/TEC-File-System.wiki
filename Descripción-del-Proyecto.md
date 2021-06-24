@@ -1,1 +1,5 @@
-.
+TEC-File-System es un proyecto desarollado en el lenguaje C++. Su implementación consiste en una simulación de la estructura de una base de datos de SQL. Se implementó un sistema de archivos que simula la acción de un disco en el cual existe una serie de nodos que contienen bloques de memoria. 
+
+El usuario podrá almacenar archivos de texto (.txt) en el raid implementado. El programa se comunicará con una aplicación llamada "Controller Node", la cual se encarga de verificar que la cada nodo del disco siempre tenga el mismo tamaño. Estos archivos de texto se almacenarán en los nodos del disco, utilizando el RAID 5, el cuál tiene aceptación a fallos y permite reconstruir un archivo utilizando el XOR. 
+
+Adicionalmente, se implementará una aplicación llamada ceROBOT, la cual se encarga de almacenar libros en el raid. También, la aplicación ceSEARCH se encarga de buscar libros en el raid y si se encuentra un fallo, esta procede a arreglar la información. 
