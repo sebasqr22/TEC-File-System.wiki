@@ -67,3 +67,31 @@ string recoverData(string partAStr, string partBStr, string parityString) {
     string recovered(recoveredVector.begin(), recoveredVector.end());
     return recovered;
 ```
+
+## Se desarrollo un algoritmo encargado de encontrar el tamaño de cada uno de los nodos de disco que pertenecen al raid que funciona de la siguiente manera:
+
+El codigo se encarga de abrir todos los nodos del disco, todos los bloques de memoria y sumar el tamaño de los archivos encontrados en el directorio
+
+```c++
+       void DiskNodeSize(vector<string> diskNodes){
+            DIR * dir; struct dirent *diread;
+            for (string diskNode : diskNodes){ 
+                vector<string> files;
+                string directory = "./RAID/" + diskNode;
+                cout << "Directorio: " << directory << endl;
+                if ((dir = opendir(directory.c_str())) != nullptr){
+                    while ((diread = readdir(dir)) != nullptr){
+                        if (string(diread->d_name).find(".txt") != string::npos)
+                            files.push_back(diread->d_name);
+                    }
+                    closedir(dir);
+                }
+                int a = 0;
+                for (auto file : files){
+                    cout << "file name: " << file << endl; 
+                    a += FileSize(directory + "/" + string(file));
+                }
+                cout << "Total Size: " << a << endl;
+            }
+        }
+```
