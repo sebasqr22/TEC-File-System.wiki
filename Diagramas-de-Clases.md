@@ -1,1 +1,1 @@
-.
+![Diagrama de Clases](https://github.com/sebasqr22/TEC-File-System/blob/main/diagramaClase.jpg)
