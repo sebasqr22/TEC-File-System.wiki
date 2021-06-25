@@ -95,3 +95,9 @@ El codigo se encarga de abrir todos los nodos del disco, todos los bloques de me
             }
         }
 ```
+
+## Se desarrollo un algoritmo de Huffman que se utiliza de la siguiente manera:
+
+El algoritmo de Huffman es utilizado para comprimir los mensajes enviados entre las aplicaciones y que este sea visto de una manera mas sencilla por parte del receptor del mensaje comprimido
+
+Tambien el algoritmo es utilizado para descomprimir el mensaje recibido y poder saber que fue lo que se comunico a través de este mensaje comprimido
